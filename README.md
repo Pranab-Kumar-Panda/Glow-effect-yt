@@ -39,28 +39,16 @@ I wanted something that looks like the ambient lighting on a TV: the video stays
 This is a personal project, so here is what is realistic:
 
 - Fixes when Instagram or YouTube change their layout and the glow breaks
-- Small improvements, like an on/off button and a strength slider
-- Simple code that is easy to read and edit, with all settings at the top of `content.js`
+- Small improvements to the glow and its controls
+- Simple code that is easy to read and edit
 
 If something looks wrong or you have an idea, open an issue and I will take a look.
 
 ## Settings
 
-Edit the `CFG` object at the top of `content.js`, reload the extension, then press F5.
+Click the Reel Glow icon in the Chrome toolbar to open its settings. Use the main switch to turn the glow on or off, or select **Instagram Reels** and **YouTube Shorts** separately.
 
-| Option       | Default | What it does                                   |
-|--------------|---------|------------------------------------------------|
-| `opacity`    | `0.75`  | Glow strength (0 to 1)                         |
-| `saturate`   | `1.4`   | How vivid the colors are                       |
-| `brightness` | `0.7`   | Glow brightness (lower = darker, more subtle)  |
-| `fps`        | `12`    | Glow updates per second (lower = lighter)      |
-| `scale`      | `2.0`   | Glow size (1.5 = small, 2.5 = large)           |
-
-To use it on YouTube Shorts only, change this line in `manifest.json`:
-
-```json
-"matches": ["https://www.youtube.com/*"],
-```
+Use the sliders to adjust **Size**, **Strength**, **Brightness**, **Color**, **Softness**, and **Updates / sec**. Use **Reset to default** to restore the original settings. Changing these settings does not require reloading an already open Reels or Shorts tab.
 
 ## Version history
 
@@ -92,9 +80,6 @@ To use it on YouTube Shorts only, change this line in `manifest.json`:
 
 These are planned and may change:
 
-- A toolbar popup with an **on/off switch**
-- **Sliders** for glow size, brightness and strength, so you do not need to edit `content.js`
-- Choose where it works: Instagram, YouTube Shorts, or both
 - Better support for light theme
 
 Have an idea? Open an issue.
