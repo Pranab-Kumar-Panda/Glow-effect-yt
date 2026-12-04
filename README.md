@@ -11,7 +11,7 @@ Reel Glow fills that space with a soft glow taken from the video itself. The col
 - Works only on Instagram Reels and YouTube Shorts
 - Normal YouTube videos, home page and search are not touched
 - Reads the real pixels of the video, so the glow always matches
-- No permissions, no tracking, no network requests
+- Uses the `storage` permission to save your settings locally. No tracking or network requests.
 
 ## How to install (on your local computer)
 
