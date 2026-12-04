@@ -15,10 +15,10 @@ Reel Glow fills that space with a soft glow taken from the video itself. The col
 
 ## How to install (on your local computer)
 
-1. Download this project and extract it, so you have the `reel-glow` folder.
+1. Download and extract the project. Find the folder that directly contains `manifest.json`.
 2. Open Chrome and go to `chrome://extensions`.
 3. Turn on **Developer mode** (top right corner).
-4. Click **Load unpacked** and select the `reel-glow` folder.
+4. Click **Load unpacked** and select that folder.
 5. Open Instagram Reels or YouTube Shorts.
 6. **Press F5** (or the refresh button) to reload the page.
 
@@ -26,7 +26,7 @@ Reel Glow fills that space with a soft glow taken from the video itself. The col
 
 Chrome only injects an extension into pages that are loaded *after* it is installed. A page that was already open does not know the extension exists yet. Refreshing with F5 loads the page again, and the glow starts working. You also need F5 after you reload or update the extension.
 
-Keep the `reel-glow` folder where it is. If you delete or move it, the extension stops working.
+Keep the extracted extension folder where it is. If you delete or move it, the extension stops working.
 
 ## Why I made this
 
